@@ -8,7 +8,8 @@
   },
   "scripts": {
     "test": "node --test",
-    "smoke": "node ./bin/agent-commerce-skill-pack.js list"
+    "smoke": "node ./bin/agent-commerce-skill-pack.js list",
+    "release:check": "npm test && npm run smoke && npm pack --dry-run"
   },
   "files": [
     "bin",

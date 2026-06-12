@@ -1,0 +1,40 @@
+{
+  "name": "@agenticsrclab/agent-commerce-integration-skill-pack",
+  "version": "0.1.0",
+  "description": "Skills and templates that teach agents how to integrate x402, AntSeed-style listings, Agentic.Market-style discovery, Virtuals ACP-style workflows, MCP, OpenClaw, and ClawHub.",
+  "type": "module",
+  "bin": {
+    "agent-commerce-skill-pack": "./bin/agent-commerce-skill-pack.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node ./bin/agent-commerce-skill-pack.js list"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    "references",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agent-commerce",
+    "x402",
+    "mcp",
+    "openclaw",
+    "clawhub",
+    "skills",
+    "marketplace",
+    "agent-tools"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agenticsrclab/agent-commerce-integration-skill-pack.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

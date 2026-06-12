@@ -1,0 +1,19 @@
+{
+  "schema_version": "agent-commerce.integration-plan.v1",
+  "target_surface": "x402 | antseed | agentic-market | virtuals-acp | mcp | openclaw | clawhub",
+  "artifact_type": "x402-service | marketplace-listing-pack | mcp-server | openclaw-plugin | clawhub-skill",
+  "discovery_flow": "no-spend",
+  "listing_flow": "no-spend",
+  "sample_flow": "no-spend",
+  "plan_flow": "no-spend",
+  "paid_execution": {
+    "requires_explicit_authorization": true,
+    "custodies_wallet": false,
+    "signs_payments": false
+  },
+  "validation": {
+    "scaffold": "agent-artifact-scaffold create <template>",
+    "package": "pack-doctor check <path> --json",
+    "payment_boundary": "x402-boundary-inspector inspect <path-or-url> --json"
+  }
+}
